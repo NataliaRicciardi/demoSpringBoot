@@ -1,5 +1,8 @@
 package com.example.demo;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class JobProcessor {
 	
 	public void processJob(Job jobTask) throws InterruptedException {
