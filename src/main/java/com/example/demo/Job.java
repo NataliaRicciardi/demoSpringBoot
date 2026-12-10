@@ -1,17 +1,33 @@
 package com.example.demo;
 
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="jobs")
 public class Job {
-	private int id;
+	
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private Long id;
+	
+	@Column(nullable = false)
 	private String name;
+	@Column(nullable = false)
 	private String status;
 	
-	public Job(int id, String name, String status) {
-		this.id = id;
+	protected Job() {} // required constructor
+	
+	public Job(String name, String status) {
 		this.name = name;
 		this.status = status;
 	}
 	
-	public int getId() {
+	public Long getId() {
 		return this.id;
 	}
 	
