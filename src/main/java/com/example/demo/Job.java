@@ -1,13 +1,20 @@
 package com.example.demo;
 
+import java.time.LocalDateTime;
+
+import org.springframework.data.annotation.CreatedDate;
+import org.springframework.data.jpa.domain.support.AuditingEntityListener;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EntityListeners;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
+@EntityListeners(AuditingEntityListener.class)
 @Table(name="jobs")
 public class Job {
 	
@@ -20,11 +27,21 @@ public class Job {
 	@Column(nullable = false)
 	private String status;
 	
+	@CreatedDate
+	@Column(nullable = false, updatable = false)
+	private LocalDateTime submittedAt;
+	
+	private LocalDateTime completedAt;
+	
 	protected Job() {} // required constructor
 	
 	public Job(String name, String status) {
 		this.name = name;
 		this.status = status;
+	}
+	
+	public void markCompleted() {
+		this.completedAt = LocalDateTime.now();
 	}
 	
 	public Long getId() {
@@ -41,5 +58,9 @@ public class Job {
 	
 	public void setStatus(String status) {
 		this.status = status;
+	}
+
+	public LocalDateTime getCompletedAt() {
+		return completedAt;
 	}
 }

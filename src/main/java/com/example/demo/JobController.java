@@ -5,6 +5,8 @@ import java.util.Optional;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.RejectedExecutionException;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -18,6 +20,7 @@ public class JobController {
 	private final JobService jobService;
 	private final JobProcessor processor;
 	private final ExecutorService threadpool;
+	private static final Logger log = LoggerFactory.getLogger(JobController.class);
 	
 	public JobController(ExecutorService jobExecutor, JobProcessor processor, JobService service) {
 		this.threadpool = jobExecutor;
@@ -44,17 +47,18 @@ public class JobController {
 					job.setStatus("FAILED");
 					jobService.saveStatus(job);
 					
-				    System.out.println("Job processing was interrupted.");
+				    log.warn("Job processing was interrupted.");
 				} catch (Exception e) {
 					job.setStatus("FAILED");
 					jobService.saveStatus(job);
-					System.out.println(e);
+					
+					log.warn(e.getMessage());
 				}
 			});
 		} catch (RejectedExecutionException e) {
 			job.setStatus("REJECTED");
 			jobService.saveStatus(job);
-			System.out.println("Job could not be submitted. Processor busy!");
+			log.warn("Job could not be submitted. Processor busy!");
 		}
 		
 		

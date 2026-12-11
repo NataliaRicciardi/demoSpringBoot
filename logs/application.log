@@ -1,0 +1,177 @@
+2026-12-11T13:08:02.600-05:00  INFO 17664 --- [demo] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 20.0.2 with PID 17664 (C:\Users\ricci\git\SpringBootDemo\demo\target\classes started by Test Account in C:\Users\ricci\git\SpringBootDemo\demo)
+2026-12-11T13:08:02.604-05:00  INFO 17664 --- [demo] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T13:08:04.712-05:00  INFO 17664 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-11T13:08:04.940-05:00  INFO 17664 --- [demo] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/demojobsdb user=ADMIN
+2026-12-11T13:08:04.942-05:00  INFO 17664 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-11T13:08:06.281-05:00  WARN 17664 --- [demo] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T13:08:06.672-05:00  INFO 17664 --- [demo] [main] com.example.demo.DemoApplication         : Started DemoApplication in 4.709 seconds (process running for 5.365)
+2026-12-11T13:08:41.141-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 21: Testing
+2026-12-11T13:08:41.246-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 22: Testing
+2026-12-11T13:08:41.336-05:00  INFO 17664 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Starting job 23: Testing
+2026-12-11T13:08:46.142-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 21 finished.
+2026-12-11T13:08:46.145-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 24: Testing
+2026-12-11T13:08:46.248-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 22 finished.
+2026-12-11T13:08:46.252-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 25: Testing
+2026-12-11T13:08:46.337-05:00  INFO 17664 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Job 23 finished.
+2026-12-11T13:08:51.147-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 24 finished.
+2026-12-11T13:08:51.256-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 25 finished.
+2026-12-11T13:11:58.715-05:00  INFO 17664 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Starting job 26: Testing
+2026-12-11T13:11:58.823-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 27: Testing
+2026-12-11T13:11:58.899-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 28: Testing
+2026-12-11T13:11:59.868-05:00  INFO 17664 --- [demo] [pool-2-thread-4] com.example.demo.JobProcessor            : Starting job 39: Testing
+2026-12-11T13:11:59.943-05:00  INFO 17664 --- [demo] [pool-2-thread-5] com.example.demo.JobProcessor            : Starting job 40: Testing
+2026-12-11T13:12:03.717-05:00  INFO 17664 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Job 26 finished.
+2026-12-11T13:12:03.721-05:00  INFO 17664 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Starting job 29: Testing
+2026-12-11T13:12:03.825-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 27 finished.
+2026-12-11T13:12:03.829-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 30: Testing
+2026-12-11T13:12:03.900-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 28 finished.
+2026-12-11T13:12:03.903-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 31: Testing
+2026-12-11T13:12:04.869-05:00  INFO 17664 --- [demo] [pool-2-thread-4] com.example.demo.JobProcessor            : Job 39 finished.
+2026-12-11T13:12:04.873-05:00  INFO 17664 --- [demo] [pool-2-thread-4] com.example.demo.JobProcessor            : Starting job 32: Testing
+2026-12-11T13:12:04.945-05:00  INFO 17664 --- [demo] [pool-2-thread-5] com.example.demo.JobProcessor            : Job 40 finished.
+2026-12-11T13:12:04.948-05:00  INFO 17664 --- [demo] [pool-2-thread-5] com.example.demo.JobProcessor            : Starting job 33: Testing
+2026-12-11T13:12:08.722-05:00  INFO 17664 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Job 29 finished.
+2026-12-11T13:12:08.726-05:00  INFO 17664 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Starting job 34: Testing
+2026-12-11T13:12:08.830-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 30 finished.
+2026-12-11T13:12:08.834-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 35: Testing
+2026-12-11T13:12:08.905-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 31 finished.
+2026-12-11T13:12:08.909-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 36: Testing
+2026-12-11T13:12:09.873-05:00  INFO 17664 --- [demo] [pool-2-thread-4] com.example.demo.JobProcessor            : Job 32 finished.
+2026-12-11T13:12:09.877-05:00  INFO 17664 --- [demo] [pool-2-thread-4] com.example.demo.JobProcessor            : Starting job 37: Testing
+2026-12-11T13:12:09.950-05:00  INFO 17664 --- [demo] [pool-2-thread-5] com.example.demo.JobProcessor            : Job 33 finished.
+2026-12-11T13:12:09.953-05:00  INFO 17664 --- [demo] [pool-2-thread-5] com.example.demo.JobProcessor            : Starting job 38: Testing
+2026-12-11T13:12:13.726-05:00  INFO 17664 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Job 34 finished.
+2026-12-11T13:12:13.836-05:00  INFO 17664 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 35 finished.
+2026-12-11T13:12:13.911-05:00  INFO 17664 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 36 finished.
+2026-12-11T13:12:14.879-05:00  INFO 17664 --- [demo] [pool-2-thread-4] com.example.demo.JobProcessor            : Job 37 finished.
+2026-12-11T13:12:14.955-05:00  INFO 17664 --- [demo] [pool-2-thread-5] com.example.demo.JobProcessor            : Job 38 finished.
+2026-12-11T13:58:31.164-05:00  INFO 17664 --- [demo] [RMI TCP Connection(51)-192.168.56.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-11T13:58:31.192-05:00  INFO 17664 --- [demo] [RMI TCP Connection(51)-192.168.56.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-11T14:00:44.433-05:00  INFO 25072 --- [demo] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 20.0.2 with PID 25072 (C:\Users\ricci\git\SpringBootDemo\demo\target\classes started by Test Account in C:\Users\ricci\git\SpringBootDemo\demo)
+2026-12-11T14:00:44.437-05:00  INFO 25072 --- [demo] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T14:00:46.668-05:00  INFO 25072 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-11T14:00:46.954-05:00  INFO 25072 --- [demo] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/demojobsdb user=ADMIN
+2026-12-11T14:00:46.956-05:00  INFO 25072 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-11T14:00:48.039-05:00  WARN 25072 --- [demo] [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "alter table if exists jobs add column submitted_at timestamp(6) not null" via JDBC [NULL not allowed for column "SUBMITTED_AT";]
+
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "alter table if exists jobs add column submitted_at timestamp(6) not null" via JDBC [NULL not allowed for column "SUBMITTED_AT";]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:91) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:566) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:506) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.migrateTable(AbstractSchemaMigrator.java:324) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:84) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:220) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:96) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:269) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$1(SchemaManagementToolCoordinator.java:101) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:100) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:35) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:33) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:327) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.internal.SessionFactoryRegistry.instantiateSessionFactory(SessionFactoryRegistry.java:64) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:458) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1452) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.0.9.jar:7.0.9]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.0.9.jar:7.0.9]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:436) ~[spring-orm-7.0.9.jar:7.0.9]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:411) ~[spring-orm-7.0.9.jar:7.0.9]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.0.9.jar:7.0.9]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1862) ~[spring-beans-7.0.9.jar:7.0.9]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1811) ~[spring-beans-7.0.9.jar:7.0.9]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:603) ~[spring-beans-7.0.9.jar:7.0.9]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.9.jar:7.0.9]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.9.jar:7.0.9]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.9.jar:7.0.9]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.9.jar:7.0.9]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.9.jar:7.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.9.jar:7.0.9]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.9.jar:7.0.9]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.1.1.jar:4.1.1]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.1.1.jar:4.1.1]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.1.1.jar:4.1.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.1.1.jar:4.1.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.1.1.jar:4.1.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.1.1.jar:4.1.1]
+	at com.example.demo.DemoApplication.main(DemoApplication.java:11) ~[classes/:na]
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: NULL not allowed for column "SUBMITTED_AT"; SQL statement:
+INSERT INTO "PUBLIC"."JOBS_COPY_3_2"("ID", "NAME", "STATUS", "COMPLETED_AT") OVERRIDING SYSTEM VALUE SELECT "ID", "NAME", "STATUS", "COMPLETED_AT" FROM "PUBLIC"."JOBS" [23502-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.get(DbException.java:223) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.get(DbException.java:199) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.table.Column.validateConvertUpdateSequence(Column.java:406) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.table.Table.convertInsertRow(Table.java:948) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.dml.Insert.addRow(Insert.java:229) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.dml.Insert.insertRows(Insert.java:203) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.dml.Insert.update(Insert.java:135) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.dml.DataChangeStatement.update(DataChangeStatement.java:77) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.CommandContainer.update(CommandContainer.java:139) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Command.executeUpdate(Command.java:306) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Command.executeUpdate(Command.java:250) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.ddl.AlterTableAlterColumn.execute(AlterTableAlterColumn.java:648) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.ddl.AlterTableAlterColumn.cloneTableStructure(AlterTableAlterColumn.java:560) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.ddl.AlterTableAlterColumn.copyData(AlterTableAlterColumn.java:343) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.ddl.AlterTableAlterColumn.update(AlterTableAlterColumn.java:244) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.CommandContainer.update(CommandContainer.java:139) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Command.executeUpdate(Command.java:306) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Command.executeUpdate(Command.java:250) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:262) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.4.240.jar:2.4.240]
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-7.0.2.jar:na]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:86) ~[hibernate-core-7.4.5.Final.jar:7.4.5.Final]
+	... 38 common frames omitted
+
+2026-12-11T14:00:48.270-05:00  WARN 25072 --- [demo] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T14:00:48.618-05:00  INFO 25072 --- [demo] [main] com.example.demo.DemoApplication         : Started DemoApplication in 4.807 seconds (process running for 5.276)
+2026-12-11T14:01:53.339-05:00  INFO 25072 --- [demo] [RMI TCP Connection(2)-192.168.56.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-11T14:01:53.342-05:00  INFO 25072 --- [demo] [RMI TCP Connection(2)-192.168.56.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-11T14:02:10.420-05:00  INFO 6952 --- [demo] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 20.0.2 with PID 6952 (C:\Users\ricci\git\SpringBootDemo\demo\target\classes started by Test Account in C:\Users\ricci\git\SpringBootDemo\demo)
+2026-12-11T14:02:10.424-05:00  INFO 6952 --- [demo] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T14:02:12.549-05:00  INFO 6952 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-11T14:02:12.754-05:00  INFO 6952 --- [demo] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/demojobsdb user=ADMIN
+2026-12-11T14:02:12.757-05:00  INFO 6952 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-11T14:02:13.981-05:00  WARN 6952 --- [demo] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T14:02:14.318-05:00  INFO 6952 --- [demo] [main] com.example.demo.DemoApplication         : Started DemoApplication in 4.494 seconds (process running for 4.952)
+2026-12-11T14:02:57.642-05:00  INFO 6952 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 41: Testing
+2026-12-11T14:02:57.745-05:00  INFO 6952 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 42: Testing
+2026-12-11T14:02:57.825-05:00  INFO 6952 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Starting job 43: Testing
+2026-12-11T14:03:02.643-05:00  INFO 6952 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 41 finished.
+2026-12-11T14:03:02.649-05:00  INFO 6952 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 44: Testing
+2026-12-11T14:03:02.747-05:00  INFO 6952 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 42 finished.
+2026-12-11T14:03:02.754-05:00  INFO 6952 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 45: Testing
+2026-12-11T14:03:02.828-05:00  INFO 6952 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Job 43 finished.
+2026-12-11T14:03:07.652-05:00  INFO 6952 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 44 finished.
+2026-12-11T14:03:07.755-05:00  INFO 6952 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 45 finished.
+2026-12-11T14:04:26.878-05:00  INFO 6952 --- [demo] [RMI TCP Connection(4)-192.168.56.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-11T14:04:26.880-05:00  INFO 6952 --- [demo] [RMI TCP Connection(4)-192.168.56.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-11T14:04:37.804-05:00  INFO 15416 --- [demo] [main] com.example.demo.DemoApplication         : Starting DemoApplication using Java 20.0.2 with PID 15416 (C:\Users\ricci\git\SpringBootDemo\demo\target\classes started by Test Account in C:\Users\ricci\git\SpringBootDemo\demo)
+2026-12-11T14:04:37.808-05:00  INFO 15416 --- [demo] [main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T14:04:39.908-05:00  INFO 15416 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-11T14:04:40.128-05:00  INFO 15416 --- [demo] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/demojobsdb user=ADMIN
+2026-12-11T14:04:40.131-05:00  INFO 15416 --- [demo] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-11T14:04:41.342-05:00  WARN 15416 --- [demo] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-11T14:04:41.677-05:00  INFO 15416 --- [demo] [main] com.example.demo.DemoApplication         : Started DemoApplication in 4.463 seconds (process running for 4.929)
+2026-12-11T14:05:05.924-05:00  INFO 15416 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 46: Testing
+2026-12-11T14:05:06.011-05:00  INFO 15416 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 47: Testing
+2026-12-11T14:05:06.101-05:00  INFO 15416 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Starting job 48: Testing
+2026-12-11T14:05:10.926-05:00  INFO 15416 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 46 finished.
+2026-12-11T14:05:10.931-05:00  INFO 15416 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 49: Testing
+2026-12-11T14:05:11.015-05:00  INFO 15416 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 47 finished.
+2026-12-11T14:05:11.021-05:00  INFO 15416 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 50: Testing
+2026-12-11T14:05:11.102-05:00  INFO 15416 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Job 48 finished.
+2026-12-11T14:05:15.932-05:00  INFO 15416 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 49 finished.
+2026-12-11T14:05:16.021-05:00  INFO 15416 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 50 finished.
+2026-12-11T14:05:38.276-05:00  INFO 15416 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Starting job 51: Testing
+2026-12-11T14:05:38.385-05:00  INFO 15416 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 52: Testing
+2026-12-11T14:05:38.475-05:00  INFO 15416 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Starting job 53: Testing
+2026-12-11T14:05:43.279-05:00  INFO 15416 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Job 51 finished.
+2026-12-11T14:05:43.284-05:00  INFO 15416 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Starting job 54: Testing
+2026-12-11T14:05:43.386-05:00  INFO 15416 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 52 finished.
+2026-12-11T14:05:43.391-05:00  INFO 15416 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Starting job 55: Testing
+2026-12-11T14:05:43.477-05:00  INFO 15416 --- [demo] [pool-2-thread-2] com.example.demo.JobProcessor            : Job 53 finished.
+2026-12-11T14:05:48.286-05:00  INFO 15416 --- [demo] [pool-2-thread-3] com.example.demo.JobProcessor            : Job 54 finished.
+2026-12-11T14:05:48.396-05:00  INFO 15416 --- [demo] [pool-2-thread-1] com.example.demo.JobProcessor            : Job 55 finished.
+2026-12-11T14:07:42.670-05:00  INFO 15416 --- [demo] [RMI TCP Connection(4)-192.168.56.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-11T14:07:42.672-05:00  INFO 15416 --- [demo] [RMI TCP Connection(4)-192.168.56.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
