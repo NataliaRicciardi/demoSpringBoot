@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<title th:text="${pageTitle}">Job Processor</title>
+	</head>
+	<body>
+		<h1>Submit jobs</h1>
+		<form th:action="@{/}" method="post">
+			<input type="text" name="jobName" placeholder="Job Name" />
+			<button type="submit">Submit</button>
+		</form>
+		<div th:if="${importantMessage}" th:text="${importantMessage}"></div>
+		
+		<h1>Jobs</h1>
+		<table>
+			<thead>
+				<th>ID</th>
+				<th>Name</th>
+				<th>Status</th>
+				<th>Submission Date (month/day/year)</th>
+				<th>Completion Date (month/day/year)</th>
+			</thead>
+			<tbody>
+				<tr th:each="job : ${jobs}">
+					<td th:text="${job.id}"></td>
+					<td th:text="${job.name}"></td>
+					<td th:text="${job.status}"></td>
+					<td th:text="${job.submittedAt != null ? #temporals.format(job.submittedAt, 'MM/dd/yyyy') : '-'}"></td>
+					<td th:text="${job.completedAt != null ? #temporals.format(job.completedAt, 'MM/dd/yyyy') : '-'}"></td>
+				</tr>
+			</tbody>
+		</table>
+	</body>
+</html>

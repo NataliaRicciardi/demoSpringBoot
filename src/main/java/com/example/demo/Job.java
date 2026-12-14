@@ -59,6 +59,10 @@ public class Job {
 	public void setStatus(String status) {
 		this.status = status;
 	}
+	
+	public LocalDateTime getSubmittedAt() {
+		return submittedAt;
+	}
 
 	public LocalDateTime getCompletedAt() {
 		return completedAt;

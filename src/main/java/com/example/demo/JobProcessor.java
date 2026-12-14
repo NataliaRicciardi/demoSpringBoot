@@ -7,17 +7,17 @@ import org.springframework.stereotype.Component;
 @Component
 public class JobProcessor {
 	
-	private final JobService jobService;
+	private final JobRepository jobRepository;
 	private static final Logger log = LoggerFactory.getLogger(JobProcessor.class);
 	
-	public JobProcessor(JobService service) {
-		this.jobService = service;
+	public JobProcessor(JobRepository jobRepository) {
+		this.jobRepository = jobRepository;
 	}
 	
 	public void processJob(Job jobTask) throws InterruptedException {
 		
 		jobTask.setStatus("RUNNING");
-		jobService.saveStatus(jobTask);
+		jobRepository.save(jobTask);
 		log.info("Starting job " + jobTask.getId() + ": " + jobTask.getName());
 		
 		Thread.sleep(5000);
@@ -25,6 +25,6 @@ public class JobProcessor {
 		log.info("Job " + jobTask.getId() + " finished.");
 		jobTask.setStatus("COMPLETED");
 		jobTask.markCompleted();
-		jobService.saveStatus(jobTask);
+		jobRepository.save(jobTask);
 	}
 }

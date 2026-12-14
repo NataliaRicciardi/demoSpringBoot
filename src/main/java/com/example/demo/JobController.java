@@ -2,11 +2,7 @@ package com.example.demo;
 
 import java.util.List;
 import java.util.Optional;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.RejectedExecutionException;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -18,13 +14,8 @@ import org.springframework.web.bind.annotation.RestController;
 public class JobController {
 	
 	private final JobService jobService;
-	private final JobProcessor processor;
-	private final ExecutorService threadpool;
-	private static final Logger log = LoggerFactory.getLogger(JobController.class);
 	
-	public JobController(ExecutorService jobExecutor, JobProcessor processor, JobService service) {
-		this.threadpool = jobExecutor;
-		this.processor = processor;
+	public JobController(JobService service) {
 		this.jobService = service;
 	}
 	
@@ -36,31 +27,7 @@ public class JobController {
 	@PostMapping("/api/jobs")
 	public Job postJobs(@RequestBody JobRequest request) {
 		
-		Job job = jobService.createJob(request.getName());
-		
-		try {
-			threadpool.submit(() -> {
-				try {
-					processor.processJob(job);
-				} catch (InterruptedException e) {
-					Thread.currentThread().interrupt();
-					job.setStatus("FAILED");
-					jobService.saveStatus(job);
-					
-				    log.warn("Job processing was interrupted.");
-				} catch (Exception e) {
-					job.setStatus("FAILED");
-					jobService.saveStatus(job);
-					
-					log.warn(e.getMessage());
-				}
-			});
-		} catch (RejectedExecutionException e) {
-			job.setStatus("REJECTED");
-			jobService.saveStatus(job);
-			log.warn("Job could not be submitted. Processor busy!");
-		}
-		
+		Job job = jobService.createAndSubmitJob(request.getName());
 		
 		return job;
 	}
